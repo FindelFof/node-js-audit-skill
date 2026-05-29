@@ -1,0 +1,36 @@
+{
+  "name": "nodejs-senior-auditor",
+  "version": "1.0.0",
+  "description": "Analyse un projet Node.js, identifie ses limites, propose des optimisations et code comme un développeur senior 10x.",
+  "author": "Generated with Claude",
+  "tags": ["nodejs", "javascript", "typescript", "audit", "performance", "security", "refactoring", "architecture"],
+  "triggers": [
+    "analyse mon projet",
+    "audite mon code",
+    "optimise ce projet",
+    "revue de code senior",
+    "trouve les problèmes",
+    "améliore le code",
+    "code review",
+    "audit nodejs"
+  ],
+  "phases": [
+    "Cartographie du projet",
+    "Audit de sécurité",
+    "Audit de performance",
+    "Audit qualité & architecture",
+    "Rapport & plan d'action"
+  ],
+  "covers": [
+    "Injection SQL / NoSQL",
+    "Secrets hardcodés",
+    "Authentification JWT",
+    "Dépendances vulnérables (npm audit)",
+    "Anti-patterns de performance (N+1, boucles await)",
+    "Gestion mémoire et streams",
+    "Architecture et séparation des concerns",
+    "Gestion d'erreurs",
+    "Tests et coverage",
+    "DevOps (Docker, CI/CD)"
+  ]
+}
